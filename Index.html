@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>My Todo List</h1>
+
+    <form id="todo-form" class="todo-form">
+      <input id="todo-input" type="text" placeholder="What needs to be done?" maxlength="120" required />
+      <input id="todo-due" type="date" aria-label="Due date" />
+      <select id="todo-priority" aria-label="Priority">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+      <button type="submit">Add</button>
+    </form>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="active">Active</button>
+        <button class="filter" data-filter="completed">Completed</button>
+      </div>
+      <span id="count" class="count"></span>
+    </div>
+
+    <ul id="todo-list" class="todo-list"></ul>
+    <p id="empty" class="empty" hidden>Nothing here yet. Add your first task!</p>
+
+    <button id="clear-completed" class="clear">Clear completed</button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

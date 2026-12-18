@@ -1,0 +1,101 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.app {
+  background: #fff;
+  width: 100%;
+  max-width: 560px;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+  align-self: flex-start;
+}
+
+h1 { margin: 0 0 20px; color: #1f2937; }
+
+.todo-form { display: flex; gap: 8px; flex-wrap: wrap; }
+.todo-form input[type="text"] { flex: 1 1 200px; }
+
+input, select, button { font: inherit; }
+
+input, select {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+input:focus, select:focus { outline: 2px solid #7c3aed; border-color: transparent; }
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  background: #4f46e5;
+  color: #fff;
+}
+
+button:hover { background: #4338ca; }
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0 10px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filters { display: flex; gap: 6px; }
+
+.filter { background: #f3f4f6; color: #374151; padding: 6px 12px; }
+.filter:hover { background: #e5e7eb; }
+.filter.active { background: #4f46e5; color: #fff; }
+
+.count { color: #6b7280; font-size: 0.9rem; }
+
+.todo-list { list-style: none; margin: 0; padding: 0; }
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-left-width: 5px;
+  border-radius: 10px;
+  margin-bottom: 8px;
+}
+
+.todo-item.low { border-left-color: #22c55e; }
+.todo-item.medium { border-left-color: #f59e0b; }
+.todo-item.high { border-left-color: #ef4444; }
+
+.todo-item input[type="checkbox"] { width: 18px; height: 18px; }
+
+.todo-body { flex: 1; min-width: 0; }
+.todo-text { word-break: break-word; color: #111827; }
+.todo-item.done .todo-text { text-decoration: line-through; color: #9ca3af; }
+
+.todo-meta { font-size: 0.8rem; color: #6b7280; margin-top: 2px; }
+.todo-meta.overdue { color: #dc2626; font-weight: 600; }
+
+.icon-btn { background: transparent; color: #6b7280; padding: 6px 8px; }
+.icon-btn:hover { background: #f3f4f6; color: #111827; }
+.icon-btn.delete:hover { color: #dc2626; }
+
+.edit-input { width: 100%; }
+
+.empty { text-align: center; color: #9ca3af; margin: 24px 0; }
+
+.clear { margin-top: 12px; background: transparent; color: #dc2626; padding: 6px 0; }
+.clear:hover { background: transparent; text-decoration: underline; }
